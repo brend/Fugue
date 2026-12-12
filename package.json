@@ -1,0 +1,27 @@
+{
+  "name": "fugue",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "test": "node --test tests/*.test.mjs",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && vite build --base=./ && node tests/pages.mjs",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@waldrumpus/orb": "0.13.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8"
+  },
+  "allowScripts": {
+    "fsevents@2.3.3": true
+  }
+}
